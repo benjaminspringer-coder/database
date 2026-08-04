@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Sync Hub",
+  "description": "Minimaler File Workspace zum Hochladen von Dateien und Exportieren auf GitHub über die Einstellungen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
